@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Riddhi-2606/leetcode/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Riddhi-2606/leetcode/tree/master/1201-ugly-number-iii) |
 ## Binary Search
 |  |
@@ -129,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Riddhi-2606/leetcode/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Riddhi-2606/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
